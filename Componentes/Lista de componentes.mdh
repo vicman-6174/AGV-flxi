@@ -1,0 +1,13 @@
+* 2 ruedas normales
+* 1 rueda para multidireccional
+* 2 motores (uno para cada rueda)
+* 3 sensores de seguimiento de línea
+* 1 sensor ultrasónico
+* 1 LED rojo
+* 1 LED verde
+* 1 boton para cada máquina de cortado
+* 1 boton en el carrito para indicar que ya se puso o se quito la carga (bolsa con material)
+* Batería recargable
+* PCL (LOGO preferentemente)
+* Puente H
+* 
